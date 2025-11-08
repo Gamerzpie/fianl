@@ -1,0 +1,13 @@
+{
+  "name": "Copy of EBM Mart",
+  "description": "A comprehensive E-Commerce Mart dashboard and storefront application with role-based access for Admins, Distributors, Customers, and Delivery Personnel.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "routes": [
+    "/",
+    "/admin",
+    "/vendor",
+    "/delivery"
+  ]
+}
